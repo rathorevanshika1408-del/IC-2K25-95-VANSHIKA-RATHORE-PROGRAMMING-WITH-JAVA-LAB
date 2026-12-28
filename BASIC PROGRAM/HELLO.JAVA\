@@ -1,1 +1,21 @@
+//BASIC PROGRAM
+class Hello{
+public static void main(String args[]){
+System.out.println("HELLO, WORLD");
+}
+}
+=================================
+// OUTPUT
+//  javac Hello.java
 
+// java Hello
+// HELLO, WORLD
+================================
+C:\Users\Lenovo> cd C:\Users\Lenovo\Documents\PGM_HELLO
+
+C:\Users\Lenovo\Documents\PGM_HELLO>javac Hello.java
+
+C:\Users\Lenovo\Documents\PGM_HELLO>java Hello
+HELLO, WORLD
+
+C:\Users\Lenovo\Documents\PGM_HELLO>
